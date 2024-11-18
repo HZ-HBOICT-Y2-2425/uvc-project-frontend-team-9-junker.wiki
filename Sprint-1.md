@@ -1,7 +1,7 @@
 ## Tasks
 * Gabriella:
 * Anan:
-* Frederick:
+* Frederic:
 * Tristan:
 * Bogdan:
 ## Assignment
