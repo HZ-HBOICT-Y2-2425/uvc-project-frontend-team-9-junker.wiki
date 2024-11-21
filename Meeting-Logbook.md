@@ -4,3 +4,5 @@
 | Nov 13    | 13:00  | Revise design document    | Gabriella, Anan, Frederick, Tristan, Bogdan |
 | Nov 14    | 13:00  | Revise design document    | Gabriella, Anan, Frederick, Tristan, Bogdan |
 | Nov 18    | 10:30  | Sprint planning    | Gabriella, Anan, Frederick, Tristan, Bogdan |
+| Nov 19    | 13:00  | Updates: UI skeleton    | Gabriella, Anan, Frederick, Tristan, Bogdan |
+| Nov 21    | 11:00  | Updates: Usermicroservice    | Gabriella, Anan, Frederick, Tristan, Bogdan |
