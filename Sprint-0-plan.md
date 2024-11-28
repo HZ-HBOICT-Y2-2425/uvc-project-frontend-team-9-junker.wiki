@@ -1,3 +1,6 @@
+## Sprint Goal: 
+Deliver a foundational design package for the Junker Community-Oriented Exchange App by drafting key system documentation, including target audience persona, system requirements, design diagrams, and a high-fidelity prototype, to prepare for the demo showcasing the conceptual framework and app architecture.
+
 ## Design Document
 1. System Problem Domain & Context - Hamin
 2. Target Audience & Persona - Anan
