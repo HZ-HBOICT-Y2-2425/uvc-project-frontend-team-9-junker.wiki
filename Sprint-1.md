@@ -41,6 +41,12 @@ By integrating small, frequent changes into feature branches, conflicts are easi
 * In cases where a feature requires contributions from multiple people, team members can work collaboratively on the same feature branch. 
 * Regular pushes and pulls from the shared branch keep everyone aligned. 
 
- 
+## For new developers:
+* Naming Conventions: Always use meaningful and consistent names for branches (feature/login, release/1.2.0, etc.).
+* Communication: Discuss major features or fixes with the team before starting.
+* Commit Messages: Write clear, descriptive commit messages.
+* Regular Pulls: Frequently pull changes from develop to ensure you’re working with the latest code.
+* Follow Policies: Adhere to any specific team policies on branch protection or reviews.
+*  
 
 
