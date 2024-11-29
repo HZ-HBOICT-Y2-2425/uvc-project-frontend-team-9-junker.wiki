@@ -9,5 +9,38 @@ Focus on uploading products for the exchange function. Create 2 microservices co
 1.  Bogdan: Listings microservices & item catalog - Friday 
 ## Deadline
 
+## Branching model
+For the branching model, we decided to implement the GitFlow model, this model facilitates collaboration, due to the following reasons: 
+
+
+### Isolation and Focus 
+
+* Each team member can work on a dedicated branch for their assigned task, ensuring no conflicts with others’ work. 
+
+* Isolation prevents incomplete or experimental code from affecting the central repository. 
+ 
+
+### Facilitates Peer Code Review 
+
+* Before merging the feature branch into the main branch, pull requests need to be created and reviewed by someone else 
+
+* This process invites team members to review code, discuss improvements, and ensure quality. 
+
+### Parallel Development 
+
+* Multiple people can work simultaneously on separate features  
+
+* Tools like Git allow team members to easily switch branches or rebase their work when needed. 
+
+### Conflict Resolution 
+
+By integrating small, frequent changes into feature branches, conflicts are easier to identify and resolve early in the development process. 
+
+### Collaboration on the Same Feature 
+
+* In cases where a feature requires contributions from multiple people, team members can work collaboratively on the same feature branch. 
+* Regular pushes and pulls from the shared branch keep everyone aligned. 
+
+ 
 
 
