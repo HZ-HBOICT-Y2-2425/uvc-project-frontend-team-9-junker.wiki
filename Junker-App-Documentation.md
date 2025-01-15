@@ -8,10 +8,12 @@ Junker is an eco-conscious exchange platform that promotes sustainable consumer 
 - Community-driven item listings.
 - Real-time chat integration.
 
-## Key Sections
-- [Setup Guide](#setup-guide)
-- [Release Notes](#release-notes)
-- [Features Overview](#features-overview)
-- [Testing Guide](#testing-guide)
-- [API Reference](#api-reference)
-- [Development Guidelines](#development-guidelines)
+# Key Sections
+
+1. [Setup Guide](./Setup-Guide)
+2. [Release Notes](./Release-Notes)
+3. [Features Overview](./Features-Overview)
+4. [Testing Guide](./Testing-Guide)
+5. [API Reference](./API-Reference)
+6. [Development Guidelines](./Development-Guidelines)
+
