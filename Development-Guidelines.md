@@ -7,7 +7,6 @@
 
 ## Code Style
 - Follow ESLint rules.
-- Use Prettier for formatting.
 
 ## Pull Requests
 - Include detailed descriptions.
